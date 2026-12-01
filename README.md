@@ -2,7 +2,7 @@
 
 > **Adasa** is a modern photography-focused web experience designed to showcase the beauty of photography through a clean, immersive, and responsive interface.
 
-🌐 **Live Demo:** [Adasa — The World of Photography](https://assignment14adasa.vercel.app/]([https://adasa-the-world-of-photography.vercel.app/])
+🌐 **Live Demo:** [Adasa — The World of Photography](https://adasa-the-world-of-photography.vercel.app/)
 
 ---
 
